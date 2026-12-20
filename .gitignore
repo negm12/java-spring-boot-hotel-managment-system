@@ -1,0 +1,14 @@
+# Build output
+target/
+out/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Secrets and local config
+.env
+*-firebase-adminsdk-*.json
+serviceAccountKey.json
